@@ -1,0 +1,23 @@
+[
+  {
+    "titulo": "[DEMO] Entre uma aula e outra",
+    "autor": "Colaboração experimental",
+    "data": "2026-12-30",
+    "tipo": "Fragmento",
+    "texto": "Espaço de demonstração para pequenos registros do cotidiano."
+  },
+  {
+    "titulo": "[DEMO] Um olhar sobre a cidade",
+    "autor": "Colaboração experimental",
+    "data": "2026-12-29",
+    "tipo": "Fotografia",
+    "texto": "Espaço reservado para uma fotografia autoral."
+  },
+  {
+    "titulo": "[DEMO] À margem do caderno",
+    "autor": "Colaboração experimental",
+    "data": "2026-12-28",
+    "tipo": "Poema",
+    "texto": "Espaço de demonstração para poesia e experimentação."
+  }
+]

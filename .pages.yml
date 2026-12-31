@@ -130,3 +130,18 @@ content:
       - { name: transparencia, label: Transparência, type: text }
       - { name: email, label: E-mail da equipe, type: string }
       - { name: sugestoes, label: Link do formulário de sugestões, type: string }
+
+  - name: retalhos
+    label: Retalhos — mural coletivo
+    type: file
+    path: content/retalhos.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: autor, label: Crédito ou pseudônimo, type: string }
+      - { name: data, label: Data, type: date, required: true }
+      - { name: tipo, label: Tipo de produção, type: string }
+      - { name: foto, label: Imagem, type: image }
+      - { name: legenda, label: Legenda e crédito, type: string }
+      - { name: texto, label: Texto, type: text }
