@@ -113,3 +113,20 @@ content:
     fields:
       - { name: edicao, label: Edição atual, type: string }
       - { name: manchete, label: Identificador da notícia de capa, type: string }
+
+  - name: sobre
+    label: Sobre nós e participação
+    type: file
+    path: content/sobre.json
+    format: json
+    fields:
+      - { name: historia, label: Nossa história, type: text }
+      - { name: manifesto, label: Manifesto editorial, type: text }
+      - { name: equipe, label: Equipe, type: text }
+      - { name: coordenacao, label: Coordenação, type: text }
+      - { name: extensao, label: Projeto de extensão, type: text }
+      - { name: carga_horaria, label: Carga horária, type: text }
+      - { name: curadoria, label: Curadoria, type: text }
+      - { name: transparencia, label: Transparência, type: text }
+      - { name: email, label: E-mail da equipe, type: string }
+      - { name: sugestoes, label: Link do formulário de sugestões, type: string }

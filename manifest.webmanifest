@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Descentralizado",
+  "short_name": "Descentralizado",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1dcae",
+  "theme_color": "#a13d29",
+  "icons": [
+    {
+      "src": "icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
