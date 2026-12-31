@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "nome": "Lia Exemplo",
+    "bio": "Perfil fictício de demonstração. Interesse editorial: literatura."
+  },
+  {
+    "nome": "Caio Exemplo",
+    "bio": "Perfil fictício de demonstração. Interesse editorial: ciência."
+  },
+  {
+    "nome": "Nina Exemplo",
+    "bio": "Perfil fictício de demonstração. Interesse editorial: cultura."
+  },
+  {
+    "nome": "Rui Exemplo",
+    "bio": "Perfil fictício de demonstração. Interesse editorial: memória."
+  }
+]

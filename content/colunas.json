@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "demo-coluna-1",
+    "titulo": "[DEMO] O direito de não saber",
+    "autor": "Lia Exemplo",
+    "data": "2026-12-30",
+    "categoria": "Cultura",
+    "edicao": "3",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma reflexão sobre a circulação do conhecimento.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-coluna-2",
+    "titulo": "[DEMO] Uma cidade que se lê",
+    "autor": "Caio Exemplo",
+    "data": "2026-12-29",
+    "categoria": "Ciência",
+    "edicao": "3",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma proposta imaginária de diálogo com a comunidade.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-coluna-3",
+    "titulo": "[DEMO] O tempo da universidade",
+    "autor": "Nina Exemplo",
+    "data": "2026-12-28",
+    "categoria": "Vida universitária",
+    "edicao": "3",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Um exercício de escrita e memória coletiva.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-coluna-4",
+    "titulo": "[DEMO] A arte de perguntar",
+    "autor": "Rui Exemplo",
+    "data": "2026-12-27",
+    "categoria": "Cidade",
+    "edicao": "2",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma reflexão sobre a circulação do conhecimento.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-coluna-5",
+    "titulo": "[DEMO] Entre ciência e cotidiano",
+    "autor": "Lia Exemplo",
+    "data": "2026-12-26",
+    "categoria": "Cultura",
+    "edicao": "2",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma proposta imaginária de diálogo com a comunidade.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-coluna-6",
+    "titulo": "[DEMO] Cartografias do encontro",
+    "autor": "Caio Exemplo",
+    "data": "2026-12-25",
+    "categoria": "Ciência",
+    "edicao": "2",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Um exercício de escrita e memória coletiva.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  }
+]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "titulo": "[DEMO] Iniciação científica em memória",
+    "area": "Simulação",
+    "prazo": "2027-03-31",
+    "descricao": "Oportunidade fictícia para testar o sistema. Não aceita inscrições."
+  },
+  {
+    "titulo": "[DEMO] Bolsa de extensão cultural",
+    "area": "Simulação",
+    "prazo": "2027-03-31",
+    "descricao": "Oportunidade fictícia para testar o sistema. Não aceita inscrições."
+  },
+  {
+    "titulo": "[DEMO] Grupo de leitura interdisciplinar",
+    "area": "Simulação",
+    "prazo": "2027-03-31",
+    "descricao": "Oportunidade fictícia para testar o sistema. Não aceita inscrições."
+  },
+  {
+    "titulo": "[DEMO] Projeto de divulgação científica",
+    "area": "Simulação",
+    "prazo": "2027-03-31",
+    "descricao": "Oportunidade fictícia para testar o sistema. Não aceita inscrições."
+  }
+]
