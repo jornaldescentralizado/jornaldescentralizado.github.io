@@ -1,0 +1,32 @@
+media:
+  input: media
+  output: media
+content:
+  - name: noticias
+    label: Notícias
+    type: file
+    path: content/noticias.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: autor, label: Autor, type: string, required: true }
+      - { name: data, label: Data, type: date, required: true }
+      - { name: foto, label: Foto, type: image }
+      - { name: legenda, label: Legenda e crédito, type: string }
+      - { name: resumo, label: Resumo, type: text }
+      - { name: texto, label: Texto completo, type: text }
+  - name: colunas
+    label: Colunas
+    type: file
+    path: content/colunas.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: autor, label: Autor, type: string, required: true }
+      - { name: data, label: Data, type: date, required: true }
+      - { name: foto, label: Foto, type: image }
+      - { name: legenda, label: Legenda e crédito, type: string }
+      - { name: resumo, label: Resumo, type: text }
+      - { name: texto, label: Texto completo, type: text }
