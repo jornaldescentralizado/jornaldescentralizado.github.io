@@ -1,23 +1,22 @@
 [
   {
-    "titulo": "[DEMO] Entre uma aula e outra",
-    "autor": "Colaboração experimental",
-    "data": "2026-12-30",
-    "tipo": "Fragmento",
-    "texto": "Espaço de demonstração para pequenos registros do cotidiano."
-  },
-  {
-    "titulo": "[DEMO] Um olhar sobre a cidade",
-    "autor": "Colaboração experimental",
-    "data": "2026-12-29",
+    "titulo": "Araucária ",
+    "autor": "Matheus Fabris Fusco",
+    "data": "2026-12-31",
     "tipo": "Fotografia",
-    "texto": "Espaço reservado para uma fotografia autoral."
+    "foto": "media/WhatsApp Image 2026-12-31 at 12.57.25 AM3.jpeg"
   },
   {
-    "titulo": "[DEMO] À margem do caderno",
-    "autor": "Colaboração experimental",
-    "data": "2026-12-28",
-    "tipo": "Poema",
-    "texto": "Espaço de demonstração para poesia e experimentação."
+    "titulo": "Unicentro",
+    "autor": "Matheus Fabris Fusco",
+    "data": "2026-12-31",
+    "tipo": "Fotografia",
+    "foto": "media/WhatsApp Image 2026-12-31 at 12.57.25 AM.jpeg"
+  },
+  {
+    "titulo": "A santa",
+    "autor": "Matheus Fabris Fusco",
+    "data": "2026-12-31",
+    "foto": "media/WhatsApp Image 2026-12-31 at 12.57.25 AM2.jpeg"
   }
 ]
