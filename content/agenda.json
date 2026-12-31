@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "titulo": "[DEMO] Roda de leitura",
+    "data": "2027-01-10",
+    "horario": "14h",
+    "local": "Local fictício",
+    "descricao": "Evento de demonstração. Não ocorrerá na realidade."
+  },
+  {
+    "titulo": "[DEMO] Mostra de arte",
+    "data": "2027-01-11",
+    "horario": "14h",
+    "local": "Local fictício",
+    "descricao": "Evento de demonstração. Não ocorrerá na realidade."
+  },
+  {
+    "titulo": "[DEMO] Encontro de pesquisa",
+    "data": "2027-01-12",
+    "horario": "14h",
+    "local": "Local fictício",
+    "descricao": "Evento de demonstração. Não ocorrerá na realidade."
+  },
+  {
+    "titulo": "[DEMO] Oficina de escrita",
+    "data": "2027-01-13",
+    "horario": "14h",
+    "local": "Local fictício",
+    "descricao": "Evento de demonstração. Não ocorrerá na realidade."
+  },
+  {
+    "titulo": "[DEMO] Debate cultural",
+    "data": "2027-01-14",
+    "horario": "14h",
+    "local": "Local fictício",
+    "descricao": "Evento de demonstração. Não ocorrerá na realidade."
+  }
+]
