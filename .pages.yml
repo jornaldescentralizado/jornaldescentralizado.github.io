@@ -30,3 +30,49 @@ content:
       - { name: legenda, label: Legenda e crédito, type: string }
       - { name: resumo, label: Resumo, type: text }
       - { name: texto, label: Texto completo, type: text }
+      
+  - name: vagas
+    label: ICs e vagas
+    type: file
+    path: content/vagas.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: area, label: Área, type: string }
+      - { name: prazo, label: Prazo, type: date }
+      - { name: contato, label: Contato, type: string }
+      - { name: descricao, label: Descrição, type: text }
+      - { name: link, label: Link, type: string }
+  - name: agenda
+    label: Agenda
+    type: file
+    path: content/agenda.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Evento, type: string, required: true }
+      - { name: data, label: Data, type: date }
+      - { name: horario, label: Horário, type: string }
+      - { name: local, label: Local, type: string }
+      - { name: descricao, label: Descrição, type: text }
+      - { name: link, label: Link, type: string }
+  - name: cartas
+    label: Correio publicado
+    type: file
+    path: content/cartas.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: data, label: Data, type: date }
+      - { name: texto, label: Carta, type: text }
+  - name: formularios
+    label: Links dos formulários
+    type: file
+    path: content/formularios.json
+    format: json
+    fields:
+      - { name: textos, label: Formulário de textos, type: string }
+      - { name: correio, label: Formulário do correio, type: string }
+
