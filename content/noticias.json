@@ -5,5 +5,85 @@
     "data": "2026-12-31",
     "resumo": "Lorem ipsum",
     "texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc consequat sapien ac urna placerat dapibus. Nulla facilisi. Suspendisse potenti. Vivamus et erat at massa finibus pellentesque. Pellentesque non orci a massa congue posuere. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices. Nam ornare consequat ipsum, eget varius massa tempor sit amet. Aenean nec velit non ex bibendum iaculis. Aliquam erat volutpat. Cras non commodo sapien. Vestibulum euismod pellentesque volutpat. In enim ipsum, mattis nec scelerisque eget, fermentum et massa. Proin non blandit magna, id luctus est. Sed vel risus nec purus pulvinar euismod. Nulla facilisi.\n\nNunc dignissim et lorem nec egestas. Proin sit amet risus nec neque vulputate varius in vel orci. Suspendisse at aliquam leo, sit amet sodales erat. Aliquam dui tortor, lobortis a sem non, tempor ullamcorper sem. Aenean posuere felis id felis gravida ornare. Ut ultrices sodales erat ut auctor. Nullam quis augue id odio posuere suscipit. Etiam vitae aliquam felis. Cras at lobortis mauris, vitae ultrices eros. Vestibulum ac lacus suscipit, commodo diam ut, pharetra orci. Pellentesque vitae posuere ante, quis hendrerit enim. Pellentesque mattis rhoncus magna, sit amet volutpat erat. Curabitur vitae velit nulla. Fusce convallis nisi mauris, dignissim ultrices tortor commodo a. Sed nec auctor sapien, vitae mollis urna.\n\nAliquam vitae egestas metus, quis ultricies lorem. Sed a dui luctus, vulputate ante eu, mollis elit. Nullam nec quam vel nisl euismod commodo venenatis a enim. In non ipsum eu metus tincidunt pellentesque interdum bibendum lacus. In sed sem eu leo laoreet congue. Praesent a metus rhoncus, pharetra lorem eget, vulputate diam. Phasellus faucibus non libero et vulputate. Etiam consectetur finibus finibus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce lobortis bibendum leo, vitae ultrices ex efficitur sit amet. Integer fringilla ligula at massa congue, ut euismod nulla lacinia. Nullam quis tortor sit amet mi mollis ultricies. Fusce sed massa suscipit orci blandit rhoncus vitae eget velit. Donec metus leo, iaculis nec erat nec, bibendum viverra felis. Curabitur quis placerat felis.\n\nNulla interdum elit consequat eros congue, ac scelerisque nisl ultricies. Aliquam cursus nisi id purus ultrices hendrerit. Aliquam orci est, porta eu magna eu, blandit efficitur lectus. In feugiat erat neque. Sed pellentesque dui et pharetra vestibulum. Donec ut molestie dui. Suspendisse potenti. Duis a laoreet nunc, ut varius libero. Curabitur finibus, sapien eget tristique viverra, ex dui consectetur tortor, quis ullamcorper leo sapien sit amet leo. Sed viverra in arcu ut maximus. Aenean egestas urna non finibus varius. Ut ultricies magna a lorem porta efficitur."
+  },
+  {
+    "id": "demo-noticia-1",
+    "titulo": "[DEMO] A universidade para além de seus muros",
+    "autor": "Lia Exemplo",
+    "data": "2026-12-30",
+    "categoria": "Cultura",
+    "edicao": "3",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma reflexão sobre a circulação do conhecimento.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-noticia-2",
+    "titulo": "[DEMO] Quem produz o conhecimento?",
+    "autor": "Caio Exemplo",
+    "data": "2026-12-29",
+    "categoria": "Ciência",
+    "edicao": "3",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma proposta imaginária de diálogo com a comunidade.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-noticia-3",
+    "titulo": "[DEMO] Uma cidade feita de encontros",
+    "autor": "Nina Exemplo",
+    "data": "2026-12-28",
+    "categoria": "Vida universitária",
+    "edicao": "3",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Um exercício de escrita e memória coletiva.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-noticia-4",
+    "titulo": "[DEMO] Bibliotecas e memórias",
+    "autor": "Rui Exemplo",
+    "data": "2026-12-27",
+    "categoria": "Cidade",
+    "edicao": "2",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma reflexão sobre a circulação do conhecimento.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-noticia-5",
+    "titulo": "[DEMO] Ciência em linguagem cotidiana",
+    "autor": "Lia Exemplo",
+    "data": "2026-12-26",
+    "categoria": "Cultura",
+    "edicao": "2",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma proposta imaginária de diálogo com a comunidade.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-noticia-6",
+    "titulo": "[DEMO] A cultura dos corredores",
+    "autor": "Caio Exemplo",
+    "data": "2026-12-25",
+    "categoria": "Ciência",
+    "edicao": "2",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Um exercício de escrita e memória coletiva.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-noticia-7",
+    "titulo": "[DEMO] O espaço público e a escuta",
+    "autor": "Nina Exemplo",
+    "data": "2026-12-24",
+    "categoria": "Vida universitária",
+    "edicao": "1",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma reflexão sobre a circulação do conhecimento.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
+  },
+  {
+    "id": "demo-noticia-8",
+    "titulo": "[DEMO] Entre livros e ruas",
+    "autor": "Rui Exemplo",
+    "data": "2026-12-23",
+    "categoria": "Cidade",
+    "edicao": "1",
+    "resumo": "Conteúdo fictício criado exclusivamente para testar o jornal. Uma proposta imaginária de diálogo com a comunidade.",
+    "texto": "DEMONSTRAÇÃO — texto fictício, sem relação com acontecimentos reais.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo eget magna. Curabitur nisi nisl, venenatis eget arcu sit amet, bibendum euismod purus. Mauris posuere tristique nulla vel euismod.\n\nEtiam non risus at urna dignissim euismod. Quisque quis tristique justo. Nunc posuere ornare ultricies. Vestibulum pulvinar enim convallis turpis fermentum, a aliquam leo ultrices."
   }
 ]
