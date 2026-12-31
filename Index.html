@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descentralizado</title>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Oswald:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--papel:#e3d3ab;--tinta:#1c1812}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--papel:#1f1c16;--tinta:#e8dec4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.5 "Old Standard TT",Georgia,serif}
+.folha{max-width:1100px;margin:auto;padding:14px}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.2;margin:0 0 8px}
+h1{font-size:clamp(2.2rem,9vw,5.5rem);text-transform:uppercase;text-align:center;border-top:5px solid}
+.data{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-block:4px double;padding:4px;font-size:.85rem}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:8px;border-bottom:2px solid;font-family:Oswald,sans-serif;text-transform:uppercase}
+.capa{display:grid;grid-template-columns:1fr 2.2fr 1fr;margin-top:16px}
+.capa>*{padding:0 14px;border-right:1px solid}.capa>:last-child{border:0}
+.manchete{font-size:clamp(1.8rem,4.5vw,3rem);text-align:center}
+.foto{aspect-ratio:16/10;background:var(--tinta);color:var(--papel);display:grid;place-items:center;margin-bottom:6px}
+article{border-bottom:1px solid;padding-bottom:10px;margin-bottom:12px}
+small{font-style:italic}
+.faixa{background:var(--tinta);color:var(--papel);text-align:center;padding:4px;margin-top:24px;text-transform:uppercase}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+footer{border-top:4px double;margin-top:24px;text-align:center;font-size:.85rem}
+@media(max-width:760px){.capa{grid-template-columns:1fr}.capa>*{border:0;padding:0}.principal{order:-1}}
+</style>
+</head>
+<body>
+<div class="folha">
+<header>
+<h1>Descentralizado</h1>
+<div class="data"><span>Unicentro</span><span id="hoje"></span><span>Edição nº 1</span></div>
+<nav><a href="#noticias">Notícias</a><a href="#colunas">Colunas</a><a href="#vagas">ICs e vagas</a><a href="#agenda">Agenda</a><a href="#escreva">Escreva</a><a href="#correio">Correio secreto</a></nav>
+</header>
+<main>
+<div class="capa" id="noticias">
+<div>
+<article><h3>Chamada de notícia</h3><p>Resumo em poucas linhas.</p></article>
+<article><h3>Outra chamada</h3><p>Resumo em poucas linhas.</p></article>
+</div>
+<div class="principal">
+<h2 class="manchete">Aqui vai a manchete principal da semana</h2>
+<div class="foto">Sua foto aqui</div>
+<small>Legenda e crédito da foto.</small>
+<p>Texto de exemplo. O primeiro parágrafo conta o que aconteceu, quando, onde e com quem.</p>
+</div>
+<aside id="colunas">
+<h2>Colunistas</h2>
+<article><h3>Título da coluna</h3><small>por Nome do Autor</small></article>
+<article><h3>Título da crítica</h3><small>por Nome do Autor</small></article>
+</aside>
+</div>
+<h2 class="faixa">Extra! Extra!</h2>
+<div class="grade">
+<section id="vagas"><h2>ICs e vagas</h2><p>Área, requisitos, prazo e contato.</p></section>
+<section id="agenda"><h2>Agenda</h2><p>Eventos na cidade e nos bares perto da Unicentro.</p></section>
+<section id="escreva"><h2>Escreva para o jornal</h2><p>Envie textos, sugestões e mensagens. Formulário em breve.</p></section>
+<section id="correio"><h2>Correio secreto</h2><p>Cartas anônimas, lidas pela equipe antes de publicar. Sem fofoca nem nomes. Formulário em breve.</p></section>
+</div>
+</main>
+<footer><p>Versão de teste. Os textos são exemplos.</p></footer>
+</div>
+<script>document.getElementById("hoje").textContent=new Date().toLocaleDateString("pt-BR",{dateStyle:"full"})</script>
+</body>
+</html>
