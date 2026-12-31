@@ -10,6 +10,8 @@
 *{box-sizing:border-box}body{margin:0;background:var(--papel);color:var(--tinta);font:18px/1.55 "Old Standard TT",Georgia,serif}.folha{max-width:1200px;margin:auto;padding:24px}a{color:inherit}h1,h2,h3{font-family:Georgia,serif;line-height:1.15;margin:0 0 12px}h1{font-size:clamp(1.65rem,7.5vw,6rem);font-style:italic;letter-spacing:-.045em;text-align:center;color:var(--vermelho);border-top:10px solid;padding:18px 0 10px}h2{font-style:italic}h3{font-size:1.35rem}.data{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-block:3px double var(--vermelho);padding:7px 0;font-size:.85rem}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;padding:12px;border-bottom:2px solid var(--vermelho);font:700 .85rem/1.5 system-ui;text-transform:uppercase}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.capa{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:32px;margin-top:24px;align-items:start}.principal{background:var(--vermelho);color:var(--creme);padding:clamp(18px,3vw,36px);border-radius:16px 16px 4px 4px}.manchete{font-size:clamp(2rem,4.5vw,3.8rem);font-style:italic}.principal article{border:0;margin:0;padding:0}.rotulo{font:700 .75rem/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;margin-bottom:16px}.lateral>section,.lateral>aside,.charge{border-top:5px solid var(--oliva);padding-top:12px;margin-bottom:24px}.charge{margin-top:24px}.arte{border:1px dashed var(--vermelho);background:#f8e7c2;min-height:150px;display:grid;place-items:center;text-align:center;padding:20px;color:#754333}.principal .arte{background:transparent;color:inherit;border-color:currentColor}.autor,small{font-style:italic;font-size:.85rem}article{border-bottom:1px solid #b59b76;padding-bottom:14px;margin-bottom:18px}p{margin:8px 0 14px}img{width:100%;height:auto;display:block}.texto{white-space:pre-line;overflow-wrap:anywhere}summary,.botao{display:inline-block;border:1px solid currentColor;padding:7px 13px;font:700 .78rem/1.5 system-ui;text-decoration:none;cursor:pointer;margin:6px 0}summary:hover,.botao:hover{background:var(--oliva);color:var(--creme)}summary:focus-visible,a:focus-visible{outline:3px solid currentColor;outline-offset:3px}details[open] summary{margin-bottom:15px}.faixa{background:var(--oliva);color:var(--creme);text-align:center;padding:12px;margin-top:24px;font-size:2rem}.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.grade>section{border-top:3px solid var(--vermelho);padding-top:12px;overflow-wrap:anywhere}.grade h2{font-size:1.35rem}footer{border-top:4px double var(--vermelho);margin-top:24px;text-align:center;font-size:.85rem}@media(max-width:900px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.folha{padding:14px}.capa{grid-template-columns:1fr;gap:16px}.grade{grid-template-columns:1fr}nav{gap:8px 14px}}
 
 .demo-aviso{font:700 .78rem/1.5 system-ui;text-align:center;padding:8px;border:1px dashed var(--vermelho);margin-bottom:12px}.data{align-items:center}#edicao{display:inline-block;border:3px double var(--vermelho);color:var(--vermelho);padding:5px 10px;font-weight:bold;text-transform:uppercase;transform:rotate(-4deg);animation:carimbo .55s .15s both}.faixa-viva{display:flex;background:var(--oliva);color:var(--creme);align-items:center;margin-top:12px}.faixa-janela{overflow:hidden;flex:1;min-width:0}.faixa-trilho{display:flex;width:max-content;animation:deslizar 24s linear infinite}.faixa-trilho span{white-space:nowrap;padding:8px 0;font:700 .8rem/1.5 system-ui;letter-spacing:.08em}.faixa-viva button{background:transparent;color:inherit;border:1px solid currentColor;margin:5px 8px;padding:5px 9px;cursor:pointer}.faixa-viva.pausada .faixa-trilho{animation-play-state:paused}nav a{position:relative}nav a:after{content:"";position:absolute;bottom:-3px;left:0;width:100%;height:2px;background:var(--vermelho);transform:scaleX(0);transform-origin:left;transition:transform .2s}nav a:hover:after,nav a:focus-visible:after{transform:scaleX(1)}.botao{transition:transform .2s,background .2s,color .2s}.botao:hover{transform:translateX(3px)}.principal article{animation:entrada .65s ease both}@keyframes carimbo{from{opacity:0;transform:rotate(-12deg) scale(1.5)}to{opacity:1;transform:rotate(-4deg) scale(1)}}@keyframes deslizar{to{transform:translateX(-50%)}}@keyframes entrada{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.faixa-trilho{width:100%}.faixa-trilho span{white-space:normal}.faixa-trilho span+span{display:none}}
+
+.opiniao-editorial,.autores-editorial{border-top:5px solid var(--oliva);padding-top:16px;margin-top:24px}.opiniao-editorial>h2,.autores-editorial>h2{font-size:clamp(1.6rem,3vw,2.2rem)}#lista-colunas,#autores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}#lista-colunas article,#autores article{border-bottom:0;border-right:1px solid #b59b76;padding:0 14px 0 0;margin:0 0 12px;overflow-wrap:anywhere}#lista-colunas article:last-child,#autores article:last-child{border-right:0}.lateral #chamadas article{margin-bottom:12px;padding-bottom:10px}.lateral #chamadas article p{margin:5px 0 8px}.lateral #chamadas article img{max-height:180px;object-fit:contain}.leitura-capa .texto{font-size:1.05rem;line-height:1.75;margin:12px 0 20px}.leitura-capa summary{background:var(--creme);color:var(--vermelho)}.leitura-capa summary:hover{background:var(--oliva);color:var(--creme)}.grade{gap:14px;align-items:start}.grade>section{background:#f8e7c2;border:1px solid #b59b76;border-top:0;padding:0 12px 12px;min-width:0}.grade>section>h2{font:700 clamp(1.05rem,1.8vw,1.4rem)/1.25 "Oswald","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.035em;background:var(--vermelho);color:var(--creme);padding:12px;margin:0 -12px 14px;font-style:normal}.grade article h3{font:700 1.12rem/1.3 Georgia,serif;color:var(--tinta);margin-bottom:7px}.grade article p{font-size:.95rem;line-height:1.45}.grade article .autor{font: .78rem/1.4 system-ui;color:#635044}.grade article:last-child{border-bottom:0;margin-bottom:0}@media(max-width:900px){#lista-colunas,#autores{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){#lista-colunas,#autores{grid-template-columns:1fr}#lista-colunas article,#autores article{border-right:0;border-bottom:1px solid #b59b76;padding:0 0 12px}.grade>section>h2{font-size:1.3rem}}
 </style>
 </head>
 <body>
@@ -25,9 +27,9 @@
 <div class="capa" id="noticias">
 <div><div class="principal"><div class="rotulo">Matéria de capa</div><div id="principal"><p>Carregando notícias...</p></div></div>
 <section class="charge" id="charge"><h2>Charge da edição</h2><div class="arte">Espaço reservado para charges e tirinhas autorais.</div></section></div>
-<div class="lateral"><section><h2>Notícias</h2><div id="chamadas"></div><a class="botao" href="acervo.html?tipo=noticias">Todas as notícias →</a></section><aside id="colunas"><h2>Colunas / Opinião</h2><div id="lista-colunas"></div></aside><section><h2>Conheça nossos colunistas</h2><div id="autores"><p>Em breve.</p></div><a class="botao" href="acervo.html?tipo=colunas">Ver todas as colunas →</a></section></div>
+<div class="lateral"><section><h2>Notícias</h2><div id="chamadas"></div><a class="botao" href="acervo.html?tipo=noticias">Todas as notícias →</a></section></div>
 </div>
-<h2 class="faixa">Extra! Extra!</h2>
+<section class="opiniao-editorial" id="colunas"><h2>Colunas / Opinião</h2><div id="lista-colunas"></div><a class="botao" href="acervo.html?tipo=colunas">Ver todas as colunas →</a></section><section class="autores-editorial"><h2>Conheça nossos colunistas</h2><div id="autores"><p>Em breve.</p></div></section><h2 class="faixa">Extra! Extra!</h2>
 <div class="grade">
 <section id="vagas"><h2>ICs e vagas</h2><div id="lista-vagas"></div></section>
 <section id="agenda"><h2>Agenda</h2><div id="lista-agenda"></div></section>
@@ -50,7 +52,8 @@ function materia(m,destaque,tipo="noticias"){
   const data=m.data?m.data.split("-").reverse().join("/"):"";
   a.append(el("p",[m.autor&&"por "+m.autor,data].filter(Boolean).join(", "),"autor"));
   if(m.resumo)a.append(el("p",m.resumo));
-  const link=el("a",tipo==="colunas"?"Ler coluna →":"Ler matéria →","botao");link.href="acervo.html?"+new URLSearchParams({tipo,id:chave(m)});a.append(link);
+  if(destaque&&m.texto){const d=el("details",null,"leitura-capa");const s=el("summary","Ler matéria ↓");d.append(s,el("div",m.texto,"texto"));d.addEventListener("toggle",()=>{s.textContent=d.open?"Recolher matéria ↑":"Ler matéria ↓"});a.append(d)}
+  const link=el("a",destaque&&m.texto?"Abrir reportagem em página própria ↗":tipo==="colunas"?"Ler coluna →":"Ler matéria →","botao");link.href="acervo.html?"+new URLSearchParams({tipo,id:chave(m)});a.append(link);
   return a
 }
 async function ler(arquivo){
@@ -69,20 +72,20 @@ Promise.all([ler("content/noticias.json"),config]).then(([l,c])=>{
   p.replaceChildren(materia(capa,true));
   document.getElementById("chamadas").replaceChildren(...l.filter(m=>m!==capa).slice(0,4).map(m=>materia(m)))
 });
-ler("content/colunas.json").then(l=>{
+const colunasCarregadas=ler("content/colunas.json");
+colunasCarregadas.then(l=>{
   const c=document.getElementById("lista-colunas");
-  const autores=[...new Set((l||[]).map(m=>m.autor).filter(Boolean))];
-  if(autores.length)document.getElementById("autores").replaceChildren(...autores.map(n=>el("p",n)));
+
   c.replaceChildren(...(l&&l.length?l.slice(0,4).map(m=>materia(m,false,"colunas")):[el("p","Nenhuma coluna disponível.")]))
 });
 ler("content/charges.json").then(l=>{if(!l?.length)return;const m=l[0],s=document.getElementById("charge");const i=el("img");i.src=m.foto;i.alt=m.legenda||m.titulo;s.replaceChildren(el("h2","Charge da edição"),el("h3",m.titulo),i,el("p","Por "+m.autor,"autor"),el("p",m.legenda))});
-ler("content/autores.json").then(l=>{if(!l?.length)return;document.getElementById("autores").replaceChildren(...l.map(m=>{const a=el("article");a.append(el("h3",m.nome));if(m.foto){const i=el("img");i.src=m.foto;i.alt=m.nome;i.style.maxWidth="120px";a.append(i)}a.append(el("p",m.bio));return a}))});
+Promise.all([ler("content/autores.json"),colunasCarregadas]).then(([l,colunas])=>{if(!l?.length){const nomes=[...new Set((colunas||[]).map(m=>m.autor).filter(Boolean))];if(nomes.length)document.getElementById("autores").replaceChildren(...nomes.map(n=>el("p",n)));return;}document.getElementById("autores").replaceChildren(...l.map(m=>{const a=el("article");a.append(el("h3",m.nome));if(m.foto){const i=el("img");i.src=m.foto;i.alt=m.nome;i.style.maxWidth="120px";a.append(i)}a.append(el("p",m.bio));return a}))});
 const hoje=new Date().toLocaleDateString("sv-SE");
 const br=d=>d?d.split("-").reverse().join("/"):"";
 function item(titulo,linhas,texto,link){
   const a=el("article");a.append(el("h3",titulo));
   linhas.filter(Boolean).forEach(t=>a.append(el("p",t,"autor")));
-  if(texto)a.append(el("p",texto,"texto"));
+  if(texto){const t=el("p",texto,"texto");a.append(t)}
   if(link&&link.startsWith("https://")){const l=el("a","Saiba mais →","botao");l.href=link;a.append(l)}
   return a
 }
