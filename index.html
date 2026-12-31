@@ -6,27 +6,8 @@
 <title>Descentralizado</title>
 <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Oswald:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--papel:#e3d3ab;--tinta:#1c1812}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--papel:#1f1c16;--tinta:#e8dec4}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.5 "Old Standard TT",Georgia,serif}
-.folha{max-width:1100px;margin:auto;padding:14px}
-a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
-h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.2;margin:0 0 8px}
-h1{font-size:clamp(2.2rem,9vw,5.5rem);text-transform:uppercase;text-align:center;border-top:5px solid}
-.data{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-block:4px double;padding:4px;font-size:.85rem}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:8px;border-bottom:2px solid;font-family:Oswald,sans-serif;text-transform:uppercase}
-.capa{display:grid;grid-template-columns:1fr 2.2fr 1fr;margin-top:16px}
-.capa>*{padding:0 14px;border-right:1px solid}.capa>:last-child{border:0}
-.manchete{font-size:clamp(1.8rem,4.5vw,3rem);text-align:center}
-.foto{aspect-ratio:16/10;background:var(--tinta);color:var(--papel);display:grid;place-items:center;margin-bottom:6px}
-article{border-bottom:1px solid;padding-bottom:10px;margin-bottom:12px}
-small{font-style:italic}
-.faixa{background:var(--tinta);color:var(--papel);text-align:center;padding:4px;margin-top:24px;text-transform:uppercase}
-.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-footer{border-top:4px double;margin-top:24px;text-align:center;font-size:.85rem}
-@media(max-width:760px){.capa{grid-template-columns:1fr}.capa>*{border:0;padding:0}.principal{order:-1}}
-img{width:100%}.texto{white-space:pre-line}.autor{font-style:italic;font-size:.85rem;margin:4px 0}summary{cursor:pointer;text-decoration:underline}
+:root{color-scheme:light;--papel:#f1dcae;--tinta:#352a26;--vermelho:#a13d29;--oliva:#526344;--creme:#fff0cc}
+*{box-sizing:border-box}body{margin:0;background:var(--papel);color:var(--tinta);font:18px/1.55 "Old Standard TT",Georgia,serif}.folha{max-width:1200px;margin:auto;padding:24px}a{color:inherit}h1,h2,h3{font-family:Georgia,serif;line-height:1.15;margin:0 0 12px}h1{font-size:clamp(1.65rem,7.5vw,6rem);font-style:italic;letter-spacing:-.045em;text-align:center;color:var(--vermelho);border-top:10px solid;padding:18px 0 10px}h2{font-style:italic}h3{font-size:1.35rem}.data{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-block:3px double var(--vermelho);padding:7px 0;font-size:.85rem}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;padding:12px;border-bottom:2px solid var(--vermelho);font:700 .85rem/1.5 system-ui;text-transform:uppercase}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.capa{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:32px;margin-top:24px;align-items:start}.principal{background:var(--vermelho);color:var(--creme);padding:clamp(18px,3vw,36px);border-radius:16px 16px 4px 4px}.manchete{font-size:clamp(2rem,4.5vw,3.8rem);font-style:italic}.principal article{border:0;margin:0;padding:0}.rotulo{font:700 .75rem/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;margin-bottom:16px}.lateral>section,.lateral>aside,.charge{border-top:5px solid var(--oliva);padding-top:12px;margin-bottom:24px}.charge{margin-top:24px}.arte{border:1px dashed var(--vermelho);background:#f8e7c2;min-height:150px;display:grid;place-items:center;text-align:center;padding:20px;color:#754333}.principal .arte{background:transparent;color:inherit;border-color:currentColor}.autor,small{font-style:italic;font-size:.85rem}article{border-bottom:1px solid #b59b76;padding-bottom:14px;margin-bottom:18px}p{margin:8px 0 14px}img{width:100%;height:auto;display:block}.texto{white-space:pre-line;overflow-wrap:anywhere}summary,.botao{display:inline-block;border:1px solid currentColor;padding:7px 13px;font:700 .78rem/1.5 system-ui;text-decoration:none;cursor:pointer;margin:6px 0}summary:hover,.botao:hover{background:var(--oliva);color:var(--creme)}summary:focus-visible,a:focus-visible{outline:3px solid currentColor;outline-offset:3px}details[open] summary{margin-bottom:15px}.faixa{background:var(--oliva);color:var(--creme);text-align:center;padding:12px;margin-top:24px;font-size:2rem}.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.grade>section{border-top:3px solid var(--vermelho);padding-top:12px;overflow-wrap:anywhere}.grade h2{font-size:1.35rem}footer{border-top:4px double var(--vermelho);margin-top:24px;text-align:center;font-size:.85rem}@media(max-width:900px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.folha{padding:14px}.capa{grid-template-columns:1fr;gap:16px}.grade{grid-template-columns:1fr}nav{gap:8px 14px}}
 </style>
 </head>
 <body>
@@ -38,9 +19,9 @@ img{width:100%}.texto{white-space:pre-line}.autor{font-style:italic;font-size:.8
 </header>
 <main>
 <div class="capa" id="noticias">
-<div id="chamadas"></div>
-<div class="principal" id="principal"><p>Carregando notícias...</p></div>
-<aside id="colunas"><h2>Colunistas</h2><div id="lista-colunas"></div></aside>
+<div><div class="principal"><div class="rotulo">Matéria de capa</div><div id="principal"><p>Carregando notícias...</p></div></div>
+<section class="charge" id="charge"><h2>Charge da edição</h2><div class="arte">Espaço reservado para charges e tirinhas autorais.</div></section></div>
+<div class="lateral"><section><h2>Notícias</h2><div id="chamadas"></div></section><aside id="colunas"><h2>Colunas / Opinião</h2><div id="lista-colunas"></div></aside><section><h2>Conheça nossos colunistas</h2><div id="autores"><p>Em breve.</p></div><a class="botao" href="#colunas">Ver colunas →</a></section></div>
 </div>
 <h2 class="faixa">Extra! Extra!</h2>
 <div class="grade">
@@ -59,11 +40,12 @@ function materia(m,destaque){
   const a=el("article");
   a.append(el(destaque?"h2":"h3",m.titulo,destaque?"manchete":""));
   if(m.foto){const i=el("img");i.src=m.foto;i.alt=m.legenda||"";a.append(i)}
+  if(destaque&&!m.foto)a.append(el("div","Espaço para arte autoral","arte"));
   if(m.legenda)a.append(el("small",m.legenda));
   const data=m.data?m.data.split("-").reverse().join("/"):"";
   a.append(el("p",[m.autor&&"por "+m.autor,data].filter(Boolean).join(", "),"autor"));
   if(m.resumo)a.append(el("p",m.resumo));
-  if(m.texto){const d=el("details");d.append(el("summary","Ler tudo"),el("div",m.texto,"texto"));a.append(d)}
+  if(m.texto){const d=el("details");d.append(el("summary","Ler matéria →"),el("div",m.texto,"texto"));a.append(d)}
   return a
 }
 async function ler(arquivo){
@@ -81,6 +63,8 @@ ler("content/noticias.json").then(l=>{
 });
 ler("content/colunas.json").then(l=>{
   const c=document.getElementById("lista-colunas");
+  const autores=[...new Set((l||[]).map(m=>m.autor).filter(Boolean))];
+  if(autores.length)document.getElementById("autores").replaceChildren(...autores.map(n=>el("p",n)));
   c.replaceChildren(...(l&&l.length?l.map(m=>materia(m)):[el("p","Nenhuma coluna disponível.")]))
 });
 const hoje=new Date().toLocaleDateString("sv-SE");
@@ -89,7 +73,7 @@ function item(titulo,linhas,texto,link){
   const a=el("article");a.append(el("h3",titulo));
   linhas.filter(Boolean).forEach(t=>a.append(el("p",t,"autor")));
   if(texto)a.append(el("p",texto,"texto"));
-  if(link&&link.startsWith("https://")){const l=el("a","Saiba mais");l.href=link;a.append(l)}
+  if(link&&link.startsWith("https://")){const l=el("a","Saiba mais →","botao");l.href=link;a.append(l)}
   return a
 }
 function lista(id,arquivo,filtrar,montar,vazio){
@@ -112,7 +96,7 @@ lista("lista-cartas","content/cartas.json",l=>l,c=>item(c.titulo,[br(c.data)],c.
 fetch("content/formularios.json",{cache:"no-cache"}).then(r=>r.json()).then(f=>{
   [["form-textos",f.textos,"Abrir formulário"],["form-correio",f.correio,"Deixar uma carta"]].forEach(([id,url,rotulo])=>{
     if(!url||!url.startsWith("https://"))return;
-    const a=el("a",rotulo);a.href=url;a.target="_blank";a.rel="noopener";
+    const a=el("a",rotulo+" →","botao");a.href=url;a.target="_blank";a.rel="noopener";
     document.getElementById(id).replaceChildren(a)
   })
 }).catch(()=>{});
