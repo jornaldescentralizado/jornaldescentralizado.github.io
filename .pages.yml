@@ -14,7 +14,7 @@ content:
       - { name: data, label: Data, type: date, required: true }
       - { name: foto, label: Foto, type: image }
       - { name: legenda, label: Legenda e crédito, type: string }
-      - { name: id, label: Identificador permanente (único, sem espaços), type: string }
+      - { name: id, label: "Identificador permanente (único, sem espaços)", type: string }
       - { name: categoria, label: Categoria, type: string }
       - { name: edicao, label: Edição, type: string }
       - { name: resumo, label: Resumo, type: text }
@@ -32,7 +32,7 @@ content:
       - { name: data, label: Data, type: date, required: true }
       - { name: foto, label: Foto, type: image }
       - { name: legenda, label: Legenda e crédito, type: string }
-      - { name: id, label: Identificador permanente (único, sem espaços), type: string }
+      - { name: id, label: "Identificador permanente (único, sem espaços)", type: string }
       - { name: categoria, label: Categoria, type: string }
       - { name: edicao, label: Edição, type: string }
       - { name: resumo, label: Resumo, type: text }
