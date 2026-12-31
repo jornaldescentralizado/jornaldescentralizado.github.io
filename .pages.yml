@@ -14,8 +14,12 @@ content:
       - { name: data, label: Data, type: date, required: true }
       - { name: foto, label: Foto, type: image }
       - { name: legenda, label: Legenda e crédito, type: string }
+      - { name: id, label: Identificador permanente (único, sem espaços), type: string }
+      - { name: categoria, label: Categoria, type: string }
+      - { name: edicao, label: Edição, type: string }
       - { name: resumo, label: Resumo, type: text }
       - { name: texto, label: Texto completo, type: text }
+      - { name: destaque, label: Destaque de capa, type: boolean }
   - name: colunas
     label: Colunas
     type: file
@@ -28,6 +32,9 @@ content:
       - { name: data, label: Data, type: date, required: true }
       - { name: foto, label: Foto, type: image }
       - { name: legenda, label: Legenda e crédito, type: string }
+      - { name: id, label: Identificador permanente (único, sem espaços), type: string }
+      - { name: categoria, label: Categoria, type: string }
+      - { name: edicao, label: Edição, type: string }
       - { name: resumo, label: Resumo, type: text }
       - { name: texto, label: Texto completo, type: text }
       
@@ -76,3 +83,33 @@ content:
       - { name: textos, label: Formulário de textos, type: string }
       - { name: correio, label: Formulário do correio, type: string }
 
+  - name: charges
+    label: Charges e produções artísticas
+    type: file
+    path: content/charges.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: autor, label: Artista, type: string, required: true }
+      - { name: data, label: Data, type: date, required: true }
+      - { name: foto, label: Arte, type: image, required: true }
+      - { name: legenda, label: Legenda e descrição, type: text }
+  - name: autores
+    label: Autores e colunistas
+    type: file
+    path: content/autores.json
+    format: json
+    list: true
+    fields:
+      - { name: nome, label: Nome, type: string, required: true }
+      - { name: foto, label: Retrato, type: image }
+      - { name: bio, label: Biografia, type: text }
+  - name: capa
+    label: Configuração da capa
+    type: file
+    path: content/capa.json
+    format: json
+    fields:
+      - { name: edicao, label: Edição atual, type: string }
+      - { name: manchete, label: Identificador da notícia de capa, type: string }
