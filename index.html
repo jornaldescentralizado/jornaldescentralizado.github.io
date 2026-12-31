@@ -44,10 +44,10 @@ img{width:100%}.texto{white-space:pre-line}.autor{font-style:italic;font-size:.8
 </div>
 <h2 class="faixa">Extra! Extra!</h2>
 <div class="grade">
-<section id="vagas"><h2>ICs e vagas</h2><p>Área, requisitos, prazo e contato.</p></section>
-<section id="agenda"><h2>Agenda</h2><p>Eventos na cidade e nos bares perto da Unicentro.</p></section>
-<section id="escreva"><h2>Escreva para o jornal</h2><p>Envie textos, sugestões e mensagens. Formulário em breve.</p></section>
-<section id="correio"><h2>Correio secreto</h2><p>Cartas anônimas, lidas pela equipe antes de publicar. Sem fofoca nem nomes. Formulário em breve.</p></section>
+<section id="vagas"><h2>ICs e vagas</h2><div id="lista-vagas"></div></section>
+<section id="agenda"><h2>Agenda</h2><div id="lista-agenda"></div></section>
+<section id="escreva"><h2>Escreva para o jornal</h2><p>Envie textos, sugestões e mensagens.</p><p id="form-textos">Formulário em breve.</p></section>
+<section id="correio"><h2>Correio secreto</h2><p>Cartas anônimas, lidas pela equipe antes de publicar. Sem fofoca nem nomes.</p><p id="form-correio">Formulário em breve.</p><div id="lista-cartas"></div></section>
 </div>
 </main>
 <footer><p>Versão de teste. Os textos são exemplos.</p></footer>
@@ -83,6 +83,39 @@ ler("content/colunas.json").then(l=>{
   const c=document.getElementById("lista-colunas");
   c.replaceChildren(...(l&&l.length?l.map(m=>materia(m)):[el("p","Nenhuma coluna disponível.")]))
 });
+const hoje=new Date().toLocaleDateString("sv-SE");
+const br=d=>d?d.split("-").reverse().join("/"):"";
+function item(titulo,linhas,texto,link){
+  const a=el("article");a.append(el("h3",titulo));
+  linhas.filter(Boolean).forEach(t=>a.append(el("p",t,"autor")));
+  if(texto)a.append(el("p",texto,"texto"));
+  if(link&&link.startsWith("https://")){const l=el("a","Saiba mais");l.href=link;a.append(l)}
+  return a
+}
+function lista(id,arquivo,filtrar,montar,vazio){
+  ler(arquivo).then(l=>{
+    const c=document.getElementById(id);
+    if(!l){c.replaceChildren(el("p","Não foi possível carregar."));return}
+    const itens=filtrar(l);
+    c.replaceChildren(...(itens.length?itens.map(montar):[el("p",vazio)]))
+  })
+}
+lista("lista-vagas","content/vagas.json",
+  l=>l.filter(v=>!v.prazo||v.prazo>=hoje),
+  v=>item(v.titulo,[v.area,v.prazo&&"Inscrições até "+br(v.prazo),v.contato&&"Contato: "+v.contato],v.descricao,v.link),
+  "Nenhuma vaga aberta no momento.");
+lista("lista-agenda","content/agenda.json",
+  l=>l.filter(e=>!e.data||e.data>=hoje).reverse(),
+  e=>item(e.titulo,[[br(e.data),e.horario].filter(Boolean).join(", "),e.local],e.descricao,e.link),
+  "Nenhum evento marcado.");
+lista("lista-cartas","content/cartas.json",l=>l,c=>item(c.titulo,[br(c.data)],c.texto),"Nenhuma carta publicada ainda.");
+fetch("content/formularios.json",{cache:"no-cache"}).then(r=>r.json()).then(f=>{
+  [["form-textos",f.textos,"Abrir formulário"],["form-correio",f.correio,"Deixar uma carta"]].forEach(([id,url,rotulo])=>{
+    if(!url||!url.startsWith("https://"))return;
+    const a=el("a",rotulo);a.href=url;a.target="_blank";a.rel="noopener";
+    document.getElementById(id).replaceChildren(a)
+  })
+}).catch(()=>{});
 </script>
 </body>
 </html>
