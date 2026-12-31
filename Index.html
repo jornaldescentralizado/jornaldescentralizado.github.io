@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.: Descentralizado :. o jornal da Unicentro</title>
+<style>
+:root{color-scheme:light;--fundo:#b9ad8c;--papel:#f1e9d0;--caixa:#ddd0a8;--tinta:#111;--link:#00339a;--visto:#5b1a78}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#14130f;--papel:#24221c;--caixa:#353127;--tinta:#e8e0c8;--link:#9db8ff;--visto:#d3a6ee}}
+body{margin:0;padding:8px;background:var(--fundo);color:var(--tinta);font:13px/1.45 Verdana,Geneva,sans-serif}
+a{color:var(--link)}a:visited{color:var(--visto)}
+#site{max-width:860px;margin:auto;background:var(--papel);border:1px solid var(--tinta);padding:8px}
+header{text-align:center;border-bottom:3px double;font-family:"Times New Roman",serif}
+h1{font-size:clamp(36px,9vw,68px);margin:0;letter-spacing:-1px}
+.barra{background:var(--caixa);border:2px outset var(--fundo);padding:4px;text-align:center;margin:6px 0}
+table{width:100%;border-collapse:collapse}
+#corpo{display:grid;grid-template-columns:160px 1fr;gap:10px}
+.caixa{border:1px solid;margin-bottom:10px}
+h2{font:bold 13px Verdana,sans-serif;background:var(--caixa);border-bottom:1px solid;margin:0;padding:3px 6px}
+.caixa>div{padding:6px}
+ul{margin:0;padding-left:16px}
+h3{font:bold 22px "Times New Roman",serif;margin:0}
+.foto{border:2px inset var(--fundo);height:180px;display:grid;place-items:center;margin:6px 0}
+td,th{border:1px solid;padding:3px 6px;text-align:left;vertical-align:top}
+th{background:var(--caixa)}
+footer{text-align:center;border-top:3px double;font-size:11px;padding-top:6px}
+@media(max-width:600px){#corpo{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="site">
+<header><h1>Descentralizado</h1><p>O jornal da comunidade da Unicentro, edição nº 1, <span id="hoje"></span></p></header>
+<nav class="barra">[ <a href="#noticias">Notícias</a> | <a href="#colunas">Colunas</a> | <a href="#vagas">ICs e vagas</a> | <a href="#agenda">Agenda</a> | <a href="#escreva">Escreva</a> | <a href="#correio">Correio secreto</a> ]</nav>
+<div id="corpo">
+<aside>
+<div class="caixa"><h2>Menu</h2><div><ul><li><a href="#noticias">Página inicial</a></li><li><a href="#colunas">Colunistas</a></li><li><a href="#vagas">Classificados</a></li><li><a href="#agenda">O que fazer</a></li></ul></div></div>
+<div class="caixa" id="escreva"><h2>Escreva!</h2><div>Mande textos e sugestões.<br><a href="#escreva">&raquo; abrir formulário</a></div></div>
+<div class="caixa" id="correio"><h2>Correio secreto</h2><div>Cartas anônimas, lidas pela equipe antes de publicar. Sem fofoca nem nomes.<br><a href="#correio">&raquo; deixar carta</a></div></div>
+</aside>
+<main>
+<div class="caixa" id="noticias"><h2>Notícias</h2><div>
+<h3>Aqui vai a manchete principal da semana</h3>
+<small>Postado por <a href="#noticias">redação</a> | categoria: notícias</small>
+<div class="foto">[ sua foto aqui ]</div>
+<p>Texto de exemplo. O primeiro parágrafo conta o que aconteceu, quando, onde e com quem. <a href="#noticias">Leia mais...</a></p>
+</div></div>
+<div class="caixa" id="colunas"><h2>Colunas</h2><div><h3>Título da coluna</h3><small>por Nome do Autor, extensão</small><p>Crítica ou dissertação. <a href="#colunas">Leia mais...</a></p></div></div>
+<div class="caixa" id="vagas"><h2>ICs e vagas</h2><div><table><tr><th>Vaga</th><th>Área</th><th>Prazo</th></tr><tr><td><a href="#vagas">Exemplo de IC</a></td><td>Área</td><td>dd/mm</td></tr><tr><td><a href="#vagas">Exemplo de vaga</a></td><td>Área</td><td>dd/mm</td></tr></table></div></div>
+<div class="caixa" id="agenda"><h2>Agenda</h2><div><table><tr><th>Data</th><th>Evento</th><th>Local</th></tr><tr><td>dd/mm</td><td>Evento na cidade</td><td>Local</td></tr><tr><td>dd/mm</td><td>Noite no bar</td><td>Perto da Unicentro</td></tr></table></div></div>
+</main>
+</div>
+<footer>Descentralizado. Rascunho para teste, com textos de exemplo.</footer>
+</div>
+<script>document.getElementById("hoje").textContent=new Date().toLocaleDateString("pt-BR")</script>
+</body>
+</html>
